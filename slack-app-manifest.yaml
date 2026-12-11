@@ -1,0 +1,24 @@
+# Optional shortcut: Slack API > Create New App > From an app manifest > paste this.
+# Replace YOUR-DOMAIN with your Render URL first.
+display_information:
+  name: TeamReply AI
+  description: Claude-powered AI assistant that answers questions, explains concepts, and generates code inside Slack.
+  background_color: "#5834c4"
+features:
+  bot_user:
+    display_name: TeamReply AI
+    always_online: false
+  slash_commands:
+    - command: /teamreply
+      url: https://YOUR-DOMAIN/slack/commands
+      description: Ask Claude AI anything.
+      usage_hint: "[your question]"
+      should_escape: false
+oauth_config:
+  scopes:
+    bot:
+      - commands
+settings:
+  org_deploy_enabled: false
+  socket_mode_enabled: false
+  token_rotation_enabled: false

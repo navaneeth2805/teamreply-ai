@@ -1,0 +1,19 @@
+{
+  "name": "teamreply-ai",
+  "version": "1.0.0",
+  "description": "Claude-powered Slack AI assistant with a /teamreply slash command",
+  "main": "src/server.js",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0"
+  }
+}
